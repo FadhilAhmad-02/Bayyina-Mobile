@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Bayyina" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#8FD5B8</item>
+        <item name="colorOnPrimary">#003827</item>
+        <item name="colorPrimaryContainer">#00513A</item>
+        <item name="colorOnPrimaryContainer">#ABF2D3</item>
+        <item name="colorSecondary">#E2C38C</item>
+        <item name="colorOnSecondary">#3F2D00</item>
+        <item name="colorSecondaryContainer">#5A4312</item>
+        <item name="colorOnSecondaryContainer">#FFDEA6</item>
+        <item name="colorTertiary">#A6CCDF</item>
+        <item name="colorOnTertiary">#083544</item>
+        <item name="colorError">#F2B8B5</item>
+        <item name="colorOnError">#601410</item>
+        <item name="android:colorBackground">#101512</item>
+        <item name="colorOnBackground">#DFE4DF</item>
+        <item name="colorSurface">#101512</item>
+        <item name="colorOnSurface">#DFE4DF</item>
+        <item name="colorSurfaceVariant">#3F4943</item>
+        <item name="colorOnSurfaceVariant">#BFC9C1</item>
+        <item name="colorOutline">#89938C</item>
+        <item name="colorOutlineVariant">#3F4943</item>
+        <item name="colorSurfaceContainerLowest">#0B0F0D</item>
+        <item name="colorSurfaceContainerLow">#191D1A</item>
+        <item name="colorSurfaceContainer">#1D211E</item>
+        <item name="colorSurfaceContainerHigh">#272B28</item>
+        <item name="colorSurfaceContainerHighest">#323633</item>
+        <item name="android:statusBarColor">#101512</item>
+        <item name="android:navigationBarColor">#191D1A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

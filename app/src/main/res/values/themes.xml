@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3, mode terang. Mode gelap ada di values-night/themes.xml -->
+    <style name="Base.Theme.Bayyina" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#237563</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#CDEBDD</item>
+        <item name="colorOnPrimaryContainer">#002117</item>
+        <item name="colorSecondary">#8A6A2F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#F4E3C2</item>
+        <item name="colorOnSecondaryContainer">#2A1A00</item>
+        <item name="colorTertiary">#3E6374</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorError">#B3261E</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="android:colorBackground">#F8FAF7</item>
+        <item name="colorOnBackground">#191C1A</item>
+        <item name="colorSurface">#F8FAF7</item>
+        <item name="colorOnSurface">#191C1A</item>
+        <item name="colorSurfaceVariant">#DCE5DD</item>
+        <item name="colorOnSurfaceVariant">#404943</item>
+        <item name="colorOutline">#707973</item>
+        <item name="colorOutlineVariant">#C0C9C1</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">#F2F5F1</item>
+        <item name="colorSurfaceContainer">#ECEFEB</item>
+        <item name="colorSurfaceContainerHigh">#E6E9E5</item>
+        <item name="colorSurfaceContainerHighest">#E1E3DF</item>
+        <item name="android:statusBarColor">#F8FAF7</item>
+        <item name="android:navigationBarColor">#F2F5F1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Bayyina" parent="Base.Theme.Bayyina" />
+
+    <!-- Teks Arab ayat dan hadis -->
+    <style name="TextAppearance.Bayyina.Arabic" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">24sp</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+</resources>
