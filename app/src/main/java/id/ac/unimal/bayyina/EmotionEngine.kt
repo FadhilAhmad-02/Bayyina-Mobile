@@ -13,7 +13,7 @@ import java.io.ByteArrayOutputStream
 @SuppressLint("SetJavaScriptEnabled")
 class EmotionEngine(
     private val activity: Activity,
-    private val state: (Boolean, String) -> Unit,
+    private val state: (Boolean, Int) -> Unit,
     private val result: (String) -> Unit
 ) {
     private var destroyed = false
@@ -41,8 +41,8 @@ class EmotionEngine(
     }
     private fun denied() = WebResourceResponse("text/plain", "UTF-8", 403, "Blocked", emptyMap(), ByteArrayInputStream(byteArrayOf()))
     inner class Bridge {
-        @JavascriptInterface fun ready() { activity.runOnUiThread { if (!destroyed) state(true, "Model siap. Ambil atau pilih foto.") } }
-        @JavascriptInterface fun error(message: String) { activity.runOnUiThread { if (!destroyed) state(true, "Analisis gagal. Coba foto lain atau buka ulang halaman.") } }
+        @JavascriptInterface fun ready() { activity.runOnUiThread { if (!destroyed) state(true, R.string.reflection_ready) } }
+        @JavascriptInterface fun error(message: String) { activity.runOnUiThread { if (!destroyed) state(true, R.string.reflection_failed) } }
         @JavascriptInterface fun result(label: String) {
             if (label !in listOf("anger", "contempt", "disgust", "fear", "happy", "neutral", "sad", "surprise")) return
             activity.runOnUiThread { if (!destroyed) result(label) }

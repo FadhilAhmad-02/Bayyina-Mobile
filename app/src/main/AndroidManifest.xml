@@ -1,10 +1,86 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-feature android:name="android.hardware.camera" android:required="false" />
-    <application android:label="${appLabel}" android:theme="@style/AppTheme" android:icon="@drawable/ic_bayyina"
-        android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/data_extraction_rules" tools:targetApi="31" android:usesCleartextTraffic="false" android:supportsRtl="true">
-        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
-            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Diminta saat runtime (fitur Ruang refleksi). Jika ditolak, galeri tetap bisa dipakai. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Android 13+: diminta saat runtime ketika pengingat salat diaktifkan. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Menjadwalkan ulang pengingat setelah HP dinyalakan ulang. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:name=".BayyinaApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@drawable/ic_bayyina"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Bayyina"
+        android:usesCleartextTraffic="false"
+        tools:targetApi="31">
+
+        <!-- Layar pembuka: langsung ke beranda jika sesi Firebase masih ada. -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".ui.quran.SurahDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.hadith.HadithListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.collection.PlaylistFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.collection.PlaylistDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.bookmark.BookmarkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.prayer.PrayerActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.reflection.ReflectionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.quiz.QuizActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".data.prayer.PrayerAlarmReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".data.prayer.BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
