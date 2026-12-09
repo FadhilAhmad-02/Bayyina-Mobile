@@ -14,3 +14,10 @@ Teks bacaan menggunakan dataset asli; tidak diganti dengan teks contoh atau hasi
 ## Sumber cadangan audio (1.4.0)
 
 EveryAyah: https://everyayah.com/ — audio per ayat Mishary Rashid Alafasy, direktori `Alafasy_128kbps`. Dipakai sebagai sumber cadangan untuk ayat yang sama ketika unduhan CDN utama gagal. Berkas diunduh saat diminta pengguna dan disimpan sementara pada cache, tidak disertakan dalam APK.
+
+## Pustaka Android (2.0.0)
+
+- AndroidX (AppCompat, Core, Activity, Fragment, Lifecycle, RecyclerView, ConstraintLayout, Room), Apache-2.0: https://developer.android.com/jetpack/androidx
+- Material Components for Android 1.12.0, Apache-2.0: https://github.com/material-components/material-components-android
+- Firebase Authentication (Firebase BoM 33.7.0): https://firebase.google.com/docs/auth — tunduk pada Ketentuan Layanan Firebase.
+- Ikon antarmuka mengikuti Material Icons (Apache-2.0): https://fonts.google.com/icons
