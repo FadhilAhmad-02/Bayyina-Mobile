@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093572815240",
+    "project_id": "ahmad-fadhil-herlambang",
+    "storage_bucket": "ahmad-fadhil-herlambang.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093572815240:android:b19224d15e6145585fb23d",
+        "android_client_info": {
+          "package_name": "id.ac.unimal.bayyina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcVHceenCE_GfUhxJ_u9OaMem4Omq6bB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

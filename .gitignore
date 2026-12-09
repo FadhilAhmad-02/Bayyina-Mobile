@@ -8,3 +8,6 @@ local.properties
 *.aab
 *.jks
 *.keystore
+
+# Rahasia penandatanganan
+keystore.properties
