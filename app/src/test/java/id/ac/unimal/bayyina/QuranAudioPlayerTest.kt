@@ -21,7 +21,7 @@ import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [28, 35])
+@Config(sdk = [28, 35], application = android.app.Application::class)
 class QuranAudioPlayerTest {
     private lateinit var player: QuranAudioPlayer
     private val context get() = RuntimeEnvironment.getApplication()
