@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_bookmark"
+        android:icon="@drawable/ic_bookmark_border"
+        android:title="@string/action_bookmark_add"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_add_surah"
+        android:icon="@drawable/ic_collection"
+        android:title="@string/action_add_surah_to_playlist"
+        app:showAsAction="ifRoom" />
+</menu>
