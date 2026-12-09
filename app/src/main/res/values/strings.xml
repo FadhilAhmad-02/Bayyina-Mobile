@@ -1,0 +1,1 @@
+<resources xmlns:tools="http://schemas.android.com/tools"><string name="points_count" tools:ignore="PluralsCandidate">%1$d poin</string><string name="expression_result">Perkiraan ekspresi: %1$s</string><string name="analyzing_photo">Menganalisis foto…</string></resources>

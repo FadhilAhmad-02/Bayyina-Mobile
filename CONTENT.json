@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "surahs": 114,
+  "ayahs": 6236,
+  "hadith_books": 9,
+  "hadiths": 38102,
+  "sha256": "8875d632fbec0730362faa844eae5f47a2cb9442cc3ce1f7ed2d0e4b91e4646f",
+  "uncompressed_bytes": 95989760,
+  "asset": "content/content.sqlite.bin",
+  "compression": "gzip"
+}

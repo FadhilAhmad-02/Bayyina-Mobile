@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="id.ac.unimal.bayyina.AudioFileStoreTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-01T20:43:07" hostname="4d5730b60fe8" time="0.93">
+  <properties/>
+  <testcase name="redirectToInsecureHttpIsRejected" classname="id.ac.unimal.bayyina.AudioFileStoreTest" time="0.895"/>
+  <testcase name="cacheEvictsOldAudioAndDoesNotExceed32MiB" classname="id.ac.unimal.bayyina.AudioFileStoreTest" time="0.018"/>
+  <testcase name="failedPrimaryFallsBackAndValidFileIsReused" classname="id.ac.unimal.bayyina.AudioFileStoreTest" time="0.007"/>
+  <testcase name="htmlAndTruncatedDownloadsNeverBecomeCachedAudio" classname="id.ac.unimal.bayyina.AudioFileStoreTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
