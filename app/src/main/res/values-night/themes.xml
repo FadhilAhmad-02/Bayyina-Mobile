@@ -3,14 +3,14 @@
     <style name="Base.Theme.Bayyina" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">#8FD5B8</item>
         <item name="colorOnPrimary">#003827</item>
-        <item name="colorPrimaryContainer">#00513A</item>
-        <item name="colorOnPrimaryContainer">#ABF2D3</item>
-        <item name="colorSecondary">#E2C38C</item>
-        <item name="colorOnSecondary">#3F2D00</item>
-        <item name="colorSecondaryContainer">#5A4312</item>
-        <item name="colorOnSecondaryContainer">#FFDEA6</item>
-        <item name="colorTertiary">#A6CCDF</item>
-        <item name="colorOnTertiary">#083544</item>
+        <item name="colorPrimaryContainer">#1E5A49</item>
+        <item name="colorOnPrimaryContainer">#D6EDDE</item>
+        <item name="colorSecondary">#A7D3BC</item>
+        <item name="colorOnSecondary">#0F3326</item>
+        <item name="colorSecondaryContainer">#25493C</item>
+        <item name="colorOnSecondaryContainer">#DEF1E2</item>
+        <item name="colorTertiary">#9FD0C3</item>
+        <item name="colorOnTertiary">#06372E</item>
         <item name="colorError">#F2B8B5</item>
         <item name="colorOnError">#601410</item>
         <item name="android:colorBackground">#101512</item>

@@ -115,7 +115,7 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
-                    app:tint="?attr/colorSecondary" />
+                    app:tint="?attr/colorPrimary" />
 
                 <TextView
                     android:id="@+id/last_read_label"
