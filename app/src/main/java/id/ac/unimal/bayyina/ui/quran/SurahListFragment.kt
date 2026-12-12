@@ -7,7 +7,7 @@ import android.view.ViewGroup
 import androidx.appcompat.widget.SearchView
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
-import androidx.recyclerview.widget.DividerItemDecoration
+import com.google.android.material.divider.MaterialDividerItemDecoration
 import id.ac.unimal.bayyina.R
 import id.ac.unimal.bayyina.databinding.FragmentSurahListBinding
 import id.ac.unimal.bayyina.util.UiState
@@ -30,7 +30,13 @@ class SurahListFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         val adapter = SurahAdapter { surah -> startActivity(SurahDetailActivity.intent(requireContext(), surah.number)) }
         binding.recyclerView.adapter = adapter
-        binding.recyclerView.addItemDecoration(DividerItemDecoration(requireContext(), DividerItemDecoration.VERTICAL))
+        binding.recyclerView.addItemDecoration(
+            MaterialDividerItemDecoration(requireContext(), MaterialDividerItemDecoration.VERTICAL).apply {
+                dividerInsetStart = (76 * resources.displayMetrics.density).toInt()
+                dividerInsetEnd = (16 * resources.displayMetrics.density).toInt()
+                isLastItemDecorated = false
+            }
+        )
 
         binding.searchView.setQuery(viewModel.currentQuery, false)
         binding.searchView.setOnQueryTextListener(object : SearchView.OnQueryTextListener {

@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="highlight_stroke">#8FD5B8</color>
+    <color name="highlight_fill">#1E5A49</color>
     <color name="outline_soft">#3F4943</color>
+    <color name="hero_start">#1F6B58</color>
+    <color name="hero_end">#0F3A30</color>
 </resources>

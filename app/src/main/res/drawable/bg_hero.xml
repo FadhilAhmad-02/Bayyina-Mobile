@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latar gradasi hijau dengan lingkaran dekoratif -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:endColor="@color/hero_end" android:startColor="@color/hero_start" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <item android:width="180dp" android:height="180dp" android:gravity="top|end" android:right="-60dp" android:top="-70dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/hero_circle" />
+        </shape>
+    </item>
+    <item android:width="110dp" android:height="110dp" android:gravity="bottom|end" android:right="40dp" android:bottom="-50dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/hero_circle" />
+        </shape>
+    </item>
+</layer-list>

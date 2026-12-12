@@ -84,6 +84,10 @@
     <string name="menu_bookmark">Bookmark</string>
     <string name="menu_reflection">Ruang refleksi</string>
     <string name="menu_quiz">Kuis ayat</string>
+    <string name="menu_prayer_sub">Waktu salat dan pengingat</string>
+    <string name="menu_bookmark_sub">Surah yang kamu tandai</string>
+    <string name="menu_reflection_sub">Foto dan rekomendasi ayat</string>
+    <string name="menu_quiz_sub">Tebak surah dan ayat</string>
     <string name="search_surah_hint">Cari nama, arti, atau nomor surah</string>
     <string name="surah_count">%1$d surah</string>
     <string name="surah_info">%1$s · %2$d ayat</string>

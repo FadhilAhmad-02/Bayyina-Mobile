@@ -10,14 +10,58 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="24dp">
+        android:paddingBottom="24dp">
+
+        <!-- Latar gradasi hijau di bagian atas; bagian bawahnya tertutup kartu form -->
+        <View
+            android:id="@+id/header_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_header"
+            app:layout_constraintBottom_toBottomOf="@id/header_anchor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Space
+            android:id="@+id/header_anchor"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="72dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/form_card" />
+
+        <!-- Kartu putih di belakang kolom-kolom form -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/form_card"
+            style="@style/Widget.Bayyina.Card.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="?attr/colorSurfaceContainerLowest"
+            app:cardCornerRadius="28dp"
+            app:layout_constraintBottom_toBottomOf="@id/form_bottom"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/subtitle" />
+
+        <Space
+            android:id="@+id/form_bottom"
+            android:layout_width="0dp"
+            android:layout_height="24dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/progress" />
 
         <ImageView
             android:id="@+id/logo"
             android:layout_width="88dp"
             android:layout_height="88dp"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="48dp"
+            android:background="@drawable/bg_logo_circle"
+            android:elevation="4dp"
             android:importantForAccessibility="no"
+            android:padding="10dp"
             android:src="@drawable/ic_bayyina"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -27,8 +71,10 @@
             android:id="@+id/title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
+            android:layout_marginTop="20dp"
+            android:paddingHorizontal="24dp"
             android:gravity="center"
+            android:textColor="@android:color/white"
             android:text="@string/login_title"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             app:layout_constraintEnd_toEndOf="parent"
@@ -42,18 +88,20 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="@string/login_subtitle"
+            android:paddingHorizontal="32dp"
             android:textAppearance="?attr/textAppearanceBodyMedium"
-            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textColor="@color/hero_on_soft"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/title" />
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/email_layout"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            style="@style/Widget.Bayyina.TextInput"
             android:layout_width="0dp"
+            android:layout_marginHorizontal="36dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="32dp"
+            android:layout_marginTop="52dp"
             android:hint="@string/field_email"
             app:startIconDrawable="@drawable/ic_email"
             app:layout_constraintEnd_toEndOf="parent"
@@ -70,8 +118,9 @@
 
         <com.google.android.material.textfield.TextInputLayout
             android:id="@+id/password_layout"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            style="@style/Widget.Bayyina.TextInput"
             android:layout_width="0dp"
+            android:layout_marginHorizontal="36dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:hint="@string/field_password"
@@ -93,6 +142,7 @@
         <com.google.android.material.button.MaterialButton
             android:id="@+id/submit_button"
             android:layout_width="0dp"
+            android:layout_marginHorizontal="36dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:minHeight="56dp"
@@ -104,6 +154,7 @@
         <com.google.android.material.progressindicator.LinearProgressIndicator
             android:id="@+id/progress"
             android:layout_width="0dp"
+            android:layout_marginHorizontal="36dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:contentDescription="@string/state_loading"
@@ -118,10 +169,10 @@
             style="@style/Widget.Material3.Button.TextButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="16dp"
             android:text="@string/login_to_register"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/progress" />
+            app:layout_constraintTop_toBottomOf="@id/form_card" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>

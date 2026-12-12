@@ -2,6 +2,7 @@ package id.ac.unimal.bayyina.ui.quran
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
+import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
@@ -90,6 +91,10 @@ class AyahAdapter(
                 if (playing) R.string.audio_pause_ayah_n else R.string.audio_play_ayah_n, ayah.number
             )
             playButton.isEnabled = ayah.audioUrl.isNotBlank()
+            // Kartu ayat yang sedang diputar diberi garis tepi hijau.
+            val density = ctx.resources.displayMetrics.density
+            root.strokeWidth = ((if (playing) 2 else 1) * density).toInt()
+            root.strokeColor = ContextCompat.getColor(ctx, if (playing) R.color.highlight_stroke else R.color.outline_soft)
             playButton.setOnClickListener { onPlay(ayah) }
             playlistButton.setOnClickListener { onAddToPlaylist(ayah) }
             shareButton.setOnClickListener { onShare(ayah) }

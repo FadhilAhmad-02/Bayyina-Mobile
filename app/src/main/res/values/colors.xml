@@ -2,5 +2,11 @@
 <resources>
     <color name="bayyina_green">#237563</color>
     <color name="highlight_stroke">#237563</color>
+    <color name="highlight_fill">#D6EDDE</color>
     <color name="outline_soft">#DEE7E0</color>
+    <!-- Gradasi kartu utama (hero) -->
+    <color name="hero_start">#2A8A72</color>
+    <color name="hero_end">#174F43</color>
+    <color name="hero_on_soft">#CCFFFFFF</color>
+    <color name="hero_circle">#1AFFFFFF</color>
 </resources>

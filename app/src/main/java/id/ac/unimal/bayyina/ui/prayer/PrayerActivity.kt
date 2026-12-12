@@ -237,6 +237,9 @@ class PrayerTimeAdapter : RecyclerView.Adapter<PrayerTimeAdapter.Holder>() {
             val density = ctx.resources.displayMetrics.density
             card.strokeWidth = ((if (isNext) 2 else 1) * density).toInt()
             card.strokeColor = ContextCompat.getColor(ctx, if (isNext) R.color.highlight_stroke else R.color.outline_soft)
+            card.setCardBackgroundColor(
+                if (isNext) ContextCompat.getColor(ctx, R.color.highlight_fill) else android.graphics.Color.TRANSPARENT
+            )
         }
     }
 }

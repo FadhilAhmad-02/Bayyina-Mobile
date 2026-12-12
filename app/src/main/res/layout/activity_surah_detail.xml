@@ -41,7 +41,7 @@
     <!-- Panel pemutar audio (muncul saat audio aktif) -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/audio_panel"
-        style="@style/Widget.Material3.CardView.Filled"
+        style="@style/Widget.Bayyina.Card.Filled"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:visibility="gone"

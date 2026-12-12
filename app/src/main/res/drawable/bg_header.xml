@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latar atas layar login/daftar: gradasi hijau, sudut bawah membulat -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:endColor="@color/hero_end" android:startColor="@color/hero_start" />
+            <corners android:bottomLeftRadius="36dp" android:bottomRightRadius="36dp" />
+        </shape>
+    </item>
+    <item android:width="220dp" android:height="220dp" android:gravity="top|end" android:right="-80dp" android:top="-90dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/hero_circle" />
+        </shape>
+    </item>
+    <item android:width="140dp" android:height="140dp" android:gravity="top|start" android:left="-50dp" android:top="120dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/hero_circle" />
+        </shape>
+    </item>
+</layer-list>

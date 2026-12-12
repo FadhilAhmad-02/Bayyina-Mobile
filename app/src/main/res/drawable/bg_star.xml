@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bintang delapan sudut (rub el hizb) untuk nomor surah dan ayat -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="?attr/colorSecondaryContainer"
+        android:pathData="M8,8H32V32H8Z M20,3L37,20L20,37L3,20Z" />
+</vector>

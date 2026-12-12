@@ -128,6 +128,7 @@ class ProfileFragment : Fragment() {
         viewModel.points.observe(viewLifecycleOwner) { binding.points.text = getString(R.string.points_count, it ?: 0) }
         viewModel.photo.observe(viewLifecycleOwner) { bitmap ->
             if (bitmap != null) {
+                binding.avatar.imageTintList = null // foto asli tanpa pewarnaan ikon
                 binding.avatar.setImageBitmap(bitmap)
                 binding.avatar.setPadding(0, 0, 0, 0)
             }
